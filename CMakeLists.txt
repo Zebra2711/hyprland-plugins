@@ -11,3 +11,5 @@ add_subdirectory(borders-plus-plus)
 add_subdirectory(csgo-vulkan-fix)
 add_subdirectory(hyprbars)
 add_subdirectory(hyprfocus)
+
+add_subdirectory(lotus-click-forwarder)

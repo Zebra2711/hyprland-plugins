@@ -92,3 +92,11 @@ build = [
     "make -C hyprfocus all",
 ]
 since_hyprland = 6066
+
+[lotus-click-forwarder]
+description = "Forward Hyprland pointer clicks to the fcitx5-lotus click socket"
+authors = ["fcitx5-lotus contributors"]
+output = "lotus-click-forwarder/lotus-click-forwarder.so"
+build = [
+    "make -C lotus-click-forwarder all",
+]
